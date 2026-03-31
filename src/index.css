@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🐝 Vocarchive 전용 커스텀 스타일 */
+@layer base {
+  body {
+    @apply bg-[#FFFBEB] text-[#B45309] antialiased;
+    /* 폰트가 더 매끄럽게 보이도록 설정 */
+  }
+}
+
+@layer utilities {
+  /* 🍯 육각형 모양 클리핑 (clip-hexagon) */
+  .clip-hexagon {
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  }
+
+  /* 🐝 꿀렁꿀렁 꿀벌 애니메이션 (bounce보다 부드러움) */
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  /* ✨ 꿀이 차오르는 부드러운 트랜지션 */
+  .honey-fill-transition {
+    transition: height 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+/* 📋 텍스트 드래그 색상도 꿀색으로! */
+::selection {
+  background-color: #FBBF24;
+  color: white;
+}
