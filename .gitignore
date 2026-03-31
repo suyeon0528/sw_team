@@ -1,0 +1,6 @@
+# 🐝 보카이브 무시 목록
+node_modules/
+dist/
+.env
+.DS_Store
+.vscode/
